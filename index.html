@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bandile Mngomezulu | Software Development Portfolio</title>
+<meta name="claude:search" content="Portfolio of Bandile Mngomezulu, a software development diploma student seeking an internship. It presents five projects: a Java messaging app with a JUnit test suite, a responsive streetwear brand website, a React fashion brand showcase, a Java hospital admission system and an operating systems case study. It also covers creative work with AI image editing and brand visuals, skills, and contact links. Large condensed headline type on a calm blue-grey page with light and dark modes. Similar to a student developer portfolio or internship landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f6;--ink:#101a2e;--muted:#4a566b;--accent:#2347e0;--rule:#c9d1de;--panel:#e1e7f0;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1626;--ink:#e9eef7;--muted:#9aa7be;--accent:#8aa0ff;--rule:#26334d;--panel:#16213a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1626;--ink:#e9eef7;--muted:#9aa7be;--accent:#8aa0ff;--rule:#26334d;--panel:#16213a;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.4rem}
+header.hero{padding:clamp(3rem,10vw,7rem) 0 clamp(2.5rem,6vw,4rem);border-bottom:1px solid var(--rule)}
+h1{font:800 clamp(4rem,19vw,12rem)/.84 "Big Shoulders Display",Impact,sans-serif;letter-spacing:-.01em}
+.lede{max-width:36rem;margin-top:2rem;font-size:1.2rem;color:var(--muted)}
+.lede strong{color:var(--ink);font-weight:600}
+.hero-links{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{display:inline-block;padding:.7rem 1.2rem;border:1.5px solid var(--ink);border-radius:.4rem;color:var(--ink);text-decoration:none;font-weight:600}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--accent)}
+.btn.primary:hover{background:var(--accent);color:var(--bg)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+section{padding:clamp(2.5rem,6vw,4rem) 0;border-bottom:1px solid var(--rule)}
+h2{font:800 clamp(2rem,6vw,3rem)/1 "Big Shoulders Display",Impact,sans-serif;margin-bottom:2rem}
+.project{display:grid;gap:1rem 3rem;grid-template-columns:1fr;padding:2rem 0;border-top:1px solid var(--rule)}
+.project:first-of-type{border-top:0;padding-top:0}
+.project h3{font:600 1.5rem/1.2 "Instrument Sans",sans-serif}
+.project .meta{color:var(--muted);margin-top:.3rem}
+.project p+p{margin-top:.8rem}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem;list-style:none;padding:0}
+.tags li{background:var(--panel);padding:.2rem .7rem;border-radius:.3rem;font-size:.92rem}
+@media (min-width:46rem){.project{grid-template-columns:18rem 1fr}}
+.skills{display:grid;gap:1.6rem 3rem;grid-template-columns:1fr}
+@media (min-width:46rem){.skills{grid-template-columns:repeat(3,1fr)}}
+.skills h3{font:600 1.1rem/1.3 "Instrument Sans",sans-serif;margin-bottom:.4rem}
+.skills p{color:var(--muted)}
+.about{max-width:40rem}
+.about p+p{margin-top:1rem}
+.contact-list{list-style:none;padding:0;display:grid;gap:.9rem;max-width:34rem}
+.contact-list li{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-bottom:.9rem;border-bottom:1px solid var(--rule)}
+.contact-list span{color:var(--muted)}
+.contact-list a{color:var(--accent);font-weight:600;text-underline-offset:.2em;overflow-wrap:anywhere}
+footer{padding:2rem 0 3rem;color:var(--muted)}
+@media (prefers-reduced-motion:no-preference){.btn{transition:background .15s,color .15s,border-color .15s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<h1>Bandile<br>Mngomezulu</h1>
+<p class="lede"><strong>Software development student looking for an internship.</strong> I’ve completed the first year of my Diploma in Information Technology: Software Development at The Independent Institute of Education. I write Java, build responsive websites and make brand visuals.</p>
+<div class="hero-links">
+<a class="btn primary" href="mailto:mngomezulubanzo@gmail.com">Email me</a>
+<a class="btn" href="#projects">See my projects</a>
+</div>
+</header>
+
+<section id="projects">
+<h2>Projects</h2>
+<article class="project">
+<div>
+<h3>QuickChat</h3>
+<p class="meta">Java command-line messaging app, sole developer</p>
+</div>
+<div>
+<p>A menu-driven messaging system that enforces session quotas, validates phone numbers and character limits, generates deterministic audit hashes and saves messages to JSON.</p>
+<p>I designed the object-oriented structure with a controller class and a message model, and kept console input and output separate from the core logic so it could be tested in isolation. A 16-case JUnit 5 suite covers the edge cases and state changes.</p>
+<ul class="tags"><li>Java</li><li>JUnit 5</li><li>JSON persistence</li><li>Git</li></ul>
+</div>
+</article>
+<article class="project">
+<div>
+<h3>Kairos Influence website</h3>
+<p class="meta">Responsive multi-page site for my own streetwear brand</p>
+</div>
+<div>
+<p>A multi-page website with a gothic look, semantic HTML5 and a responsive CSS layout, built from scratch as my Web Development portfolio of evidence.</p>
+<p>I added vanilla JavaScript for page interaction and validated enquiry and contact forms, optimised the site for search, kept a versioned CHANGELOG.md, and deployed it live on Netlify.</p>
+<ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>SEO</li><li>Netlify</li><li>Git and GitHub</li></ul>
+</div>
+</article>
+<article class="project">
+<div>
+<h3>BohemianClo interactive showcase</h3>
+<p class="meta">React and TypeScript single-page brand site</p>
+</div>
+<div>
+<p>A cinematic one-page showcase for the BohemianClo fashion brand. It opens on a full-screen looping video, drops the brand logo in with a GSAP animation, and reveals each section with scroll-triggered motion.</p>
+<p>It includes a six-look product gallery with a lightbox and a contact form with required-field validation, built as a responsive React app with a component-based structure.</p>
+<ul class="tags"><li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li><li>Framer Motion</li><li>GSAP</li></ul>
+</div>
+</article>
+<article class="project">
+<div>
+<h3>Hospital Patient Admission System</h3>
+<p class="meta">Java and Maven application</p>
+</div>
+<div>
+<p>A Java application for managing hospital patient admissions, built as a Maven project with unit tests written in JUnit 5.</p>
+<ul class="tags"><li>Java</li><li>Maven</li><li>JUnit 5</li></ul>
+</div>
+</article>
+<article class="project">
+<div>
+<h3>ApliSoft Technologies case study</h3>
+<p class="meta">Operating systems and systems analysis, individual work</p>
+</div>
+<div>
+<p>A systems analysis that links a business’s operations to operating system capabilities. I weighed OS architecture and resource management trade-offs and mapped data flows between departments to find bottlenecks.</p>
+<p>The governance plan builds in the ACM Code of Conduct and Tuckman’s stages of team development, so the technical recommendations come with ethical and team-delivery standards.</p>
+<ul class="tags"><li>Operating systems</li><li>Systems analysis</li><li>Technical documentation</li></ul>
+</div>
+</article>
+</section>
+
+<section id="creative">
+<h2>Creative work</h2>
+<article class="project">
+<div>
+<h3>Brand visuals and AI image editing</h3>
+<p class="meta">Kairos Influence and personal projects</p>
+</div>
+<div>
+<p>I create the digital media for Kairos Influence, including promotional graphics, event flyers and brand moodboards. I also use generative AI tools to sharpen and enhance photos, remove or swap backgrounds, and turn casual photos into studio-quality portraits.</p>
+<ul class="tags"><li>Canva</li><li>CapCut</li><li>Generative AI tools</li><li>Brand design</li></ul>
+</div>
+</article>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div><h3>Programming</h3><p>Java, object-oriented design, unit testing with JUnit 5, Maven, JSON file persistence, Git, algorithm design and debugging</p></div>
+<div><h3>Web</h3><p>HTML5, CSS3, vanilla JavaScript, React, TypeScript, Tailwind CSS, Framer Motion, GSAP, responsive layouts, form validation, on-page SEO, deployment with Netlify and GitHub Pages</p></div>
+<div><h3>Systems and professional</h3><p>Operating systems concepts, business information systems analysis, technical documentation, ACM Code of Conduct, working to a brief and a deadline</p></div>
+</div>
+</section>
+
+<section id="about">
+<h2>About</h2>
+<div class="about">
+<p>I’m a software development student at The Independent Institute of Education. I finished my second semester with distinctions in Operating Systems and Web Development.</p>
+<p>Outside class I run Kairos Influence, a streetwear brand, so I’ve built and shipped a real website and produced the content that goes with it. I’m looking for an internship where I can write production code and learn from a team.</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<ul class="contact-list">
+<li><span>Email</span><a href="mailto:mngomezulubanzo@gmail.com">mngomezulubanzo@gmail.com</a></li>
+<li><span>LinkedIn</span><a href="https://za.linkedin.com/in/bandile-m-4a958a260">linkedin.com/in/bandile-m-4a958a260</a></li>
+<li><span>GitHub</span><a href="https://github.com/mngomezulubanzo">github.com/mngomezulubanzo</a></li>
+</ul>
+</section>
+
+<footer>
+<p>Bandile Mngomezulu, Diploma in Information Technology: Software Development</p>
+</footer>
+</div>
+</body>
+</html>
